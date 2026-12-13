@@ -1,0 +1,12 @@
+fastapi==0.121.3
+uvicorn==0.38.0
+pydantic==2.12.4
+starlette==0.50.0
+pandas==2.3.3
+numpy==2.3.5
+scipy==1.16.3
+scikit-learn==1.7.2
+joblib==1.5.2
+threadpoolctl==3.5.0
+tzdata==2025.2
+predict-future-sales @ git+https://github.com/samgom13/PRODUCT-DEVELOPMENT.git@7aa27614e8f3a9285d94c605f6a5852c8eaed89a
